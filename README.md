@@ -56,7 +56,8 @@ This list gathers helpful resources specifically geared towards developers aimin
 - **[ChatGPT](https://chat.openai.com/)** – Use AI to practice conversations, improve writing, and get language assistance.  
 - **[GetPronounce.com](https://getpronounce.com/)** – AI-driven platform for mastering English pronunciation. Great for polishing your speaking skills, especially for meetings, presentations, or interviews.  
 - **[DeepL Translator](https://www.deepl.com/translator)** – High-quality translation tool to understand technical English better.  
-- **[italki](https://www.italki.com/)** – One-on-one English lessons with professional tutors.  
+- **[italki](https://www.italki.com/)** – One-on-one English lessons with professional tutors.
+- **[WinkLingo](https://winklingo.com/en/movie-quote-finder)** - Search 200M+ real movie and YouTube lines by phrase or meaning in your native language, with dual subtitles and instant clip playback for spoken listening and pronunciation.  
 
 
 
