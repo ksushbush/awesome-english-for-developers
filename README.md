@@ -116,6 +116,7 @@ This list gathers helpful resources specifically geared towards developers aimin
 
 - **[LeetCode Discuss](https://leetcode.com/discuss/)** – Practice explaining your solutions in English.  
 - **[English for Coding Interviews (Article)](https://some-site.com/english-for-coding-interviews)** – Tips on speaking confidently during interviews.
+- **[ItEng interview guides](https://iteng.dev/guides/)** – Public examples for explaining technical concepts and interview answers aloud in English.
 
 
 
