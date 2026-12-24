@@ -57,6 +57,7 @@ This list gathers helpful resources specifically geared towards developers aimin
 - **[GetPronounce.com](https://getpronounce.com/)** – AI-driven platform for mastering English pronunciation. Great for polishing your speaking skills, especially for meetings, presentations, or interviews.  
 - **[DeepL Translator](https://www.deepl.com/translator)** – High-quality translation tool to understand technical English better.  
 - **[italki](https://www.italki.com/)** – One-on-one English lessons with professional tutors.  
+- **[Word Atlas (词光)](https://github.com/designfuchen/word-atlas)** – Open-source (CC BY 4.0, 6,200+ stars) 7,298-word illustrated English vocabulary dataset with a free zero-signup [web explorer](https://0xlei.tech/words/) and native offline FSRS-6 [iOS app](https://apps.apple.com/app/id6827459612) featuring UK & US voiced example sentences.  
 
 
 
